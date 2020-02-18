@@ -52,12 +52,11 @@ The factory manufacture metal glass for construction with 100% project based, wh
   - Make manual "Internal Transfer" to transfer all of the to Onsite location
   - Onsite location, they operate another manual "Internal Transfer" in order to stock request the fire alarm.
   - During all these times, the Time Sheet will be used to log all cost related to labour
-- Project Costing
-  - 
-
-## Windows Explaination
-
-[[Project Bids]]
+- Project Costing Reports
+  - Earned Value -- ??? what is the description of this. i.e., what is the main data used ???
+  - Work In Progress Statement -- ???
+  - Project Cost and Revenue -- ???
+  - Non Aggregated Measurement -- ??? is this being used ?
 
 ## Learning Points
 - There is no relation between Product Bid's labor & material quantity, right? We will just create product and set the relation in Analytic Plan tab.
