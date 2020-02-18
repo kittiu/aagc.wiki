@@ -1,15 +1,17 @@
 # Project Expert - AAGC
 
+The factory manufacture metal glass for construction with 100% project based, which means it is all make to order by project.
+
 ## Requirement Overview of AAGC
 
-- The factory manufacture metal glass for construction
-- 100% project based, which means it is all make to order by project
 - Management need to control project costing, profitability
-- Project need to ensure that required products are delivered to construction site on the timely manner
-- Factory need to ensure that it an fullfill the needs of the project
-- Production Lines has capability of routing based on product BOM
+- Project need the way to communicate tasks and progress withing the project
+- Project also need to ensure that required products are delivered to construction site on the timely manner
+- Factory need to ensure that it can fulfill the needs of the project, on the timely manner
+- Factory has the good way to schedule the production
+- The Production Lines has capability of manage work station and routing based on product BOM
 - Both material cost and labor cost incurred on the project can be monitored and reflected on the project costing reports
-- Customer Payment Planning, based on contract/agreement.
+- Customer Invoice/Payment Planning, based on contract/agreement.
 
 ## Scenario:
 - A new project "AAA" is open for bidding, AAGC will propose the biding @ 10,000,000 baht, consisting of,
@@ -17,26 +19,41 @@
   - Materials
     - MTO-MO Products = 10,000 pieces of windows
       - 1 windows BOM consist of 1 frame + 1 glass
-      - 2 work station, 1) COMPOSE and 2) FINISHING
-    - MTS-PO Products = 1000 fire alarm
+      - 2 workstations, 1) COMPOSE and 2) FINISHING
+    - MTO-PO Products = 1000 fire alarm
   - Installation service
-    - Windows
-    - Fire Alarm
+    - Windows Installation
+    - Fire Alarm Installation
 - Product Duration = 3 months (design, produce, install)
 
 ## Sample Execution Steps
 
-### Project Duration
-
-- 1/M1
+- Project bidding
   - Create Project Biding
-    - Add Components which consist of service and prodct
+    - Add Bidding Components which consist of service and products
     - Add other labor, other material
-    - See the estimated revenue/cost/profit.
+    - See the estimated revenue/cost/profit
+    - Manually create the project and reference it to this Bidding
   - Confirm Biding and create Quotation (multiple times)
-- 5/M1
+- Sales / invoice plan
   - Quotation is confirmed as Sales Order
   - Create Invoice Planning, i.e., 3 installments for Design / Production / Installation
+  - Later on the finance personnel will keep track of the installments
+- Project Kickoff
+  - Project kick off, PM detail the WBS (sub projects and tasks)
+  - Engineers can focus on the Engineering Detailed Design, and prepare project BOM's and working procedure (work centers instructions)
+- Project Planning
+  - PM schedule plan for all required resource (on each sub project, create Resources manually ???)
+  - MO(s) and PO(s) will be auto created, based on procurement rules.
+  - Back to factory, operations can view MO and PO schedule through the Calendar view
+- Procured Materials
+  - For Buy items, the 1,000 Fire Alarms arrived into Factory/Stock
+  - For Manufacture items, the 10,000 Glass Windows, is produced into Factory/FG
+  - Make manual "Internal Transfer" to transfer all of the to Onsite location
+  - Onsite location, they operate another manual "Internal Transfer" in order to stock request the fire alarm.
+  - During all these times, the Time Sheet will be used to log all cost related to labour
+- Project Costing
+  - 
 
 ## Windows Explaination
 
