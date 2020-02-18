@@ -38,6 +38,10 @@
   - Quotation is confirmed as Sales Order
   - Create Invoice Planning, i.e., 3 installments for Design / Production / Installation
 
+## Windows Explaination
+
+[[Project Bids]]
+
 ## Learning Points
 - There is no relation between Product Bid's labor & material quantity, right? We will just create product and set the relation in Analytic Plan tab.
 
