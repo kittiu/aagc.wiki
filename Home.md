@@ -43,9 +43,9 @@ The factory manufacture metal glass for construction with 100% project based, wh
   - Project kick off, PM detail the WBS (sub projects and tasks)
   - Engineers can focus on the Engineering Detailed Design, and prepare project BOM's and working procedure (work centers instructions)
 - Project Planning
-  - PM schedule plan for all required resource (on each sub project, create Resources manually ???)
-  - MO(s) and PO(s) will be auto created, based on procurement rules.
-  - Back to factory, operations can view MO and PO schedule through the Calendar view
+  - PM schedule plan for all required Resources (on each sub project, create Resources manually ???)
+  - MO(s) and PO(s) will be auto created from the confirmed "Resources", based on procurement rules.
+  - Back to factory, operations can view MO and PO schedule through the Calendar view (?? any better way to manage and schedule the plan ??)
 - Procured Materials
   - For Buy items, the 1,000 Fire Alarms arrived into Factory/Stock
   - For Manufacture items, the 10,000 Glass Windows, is produced into Factory/FG
