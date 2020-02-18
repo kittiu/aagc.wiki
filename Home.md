@@ -26,11 +26,16 @@ Scenario:
 
 **Project-Expert Steps**
 
-Sample of working steps (duration month 1 - month 3)
-- 1/mo1
-  - Create Product Bid
-    - 
-
+Sample of working steps (duration M1 - M3)
+- 1/M1
+  - Create Project Biding
+    - Add Components which consist of service and prodct
+    - Add other labor, other material
+    - See the estimated revenue/cost/profit.
+  - Confirm Biding and create Quotation (multiple times)
+- 5/M1
+  - Quotation is confirmed as Sales Order
+  - Create Invoice Planning, i.e., 3 installments for Design / Production / Installation
 
 **Learning Points**
 - There is no relation between Product Bid's labor & material quantity, right? We will just create product and set the relation in Analytic Plan tab.
