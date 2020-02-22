@@ -1,5 +1,7 @@
 # Project Expert - AAGC
 
+https://docs.google.com/document/d/1kaDIDiL8IAD0YZJB9Ht6IVs7XiH1aO-TWZoeyrPJY_0/edit
+
 The factory manufacture metal glass for construction with 100% project based, which means it is all make to order by project.
 
 ## Requirement Overview of AAGC
